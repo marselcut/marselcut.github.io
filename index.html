@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Марсель Митягин, монтажный стол</title>
+<meta name="claude:search" content="Портфолио видеомонтажёра Марселя Митягина, вариант «Монтажный стол», версия 2. Первая страница с именем, бобина «Лучшее», дальше трёхмерный стол с бобинами: у подкастов, разборов, Shorts, влогов, рекламы, моушн-графики, науки и 3D своя плёнка. При прокрутке плёнка идёт через кадровое окно, внизу таймлайн с настоящими длительностями. Есть страница «Обо мне» с резюме, которое можно открыть и скачать в PDF, и английская версия, кнопка RU / EN.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Монтаж длинных YouTube-роликов, подкастов и Shorts. 41 работа в портфолио, 49 млн просмотров на YouTube.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;700&family=Sofia+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cv.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="load" role="status"><b>Заряжаю плёнку</b><span id="pct">0 %</span></div>
+
+<header>
+  <nav><a href="#top" class="me">Главная</a><button id="openList">Все работы</button><button id="openProc">Процесс<span class="wide"> работы</span></button><button id="openAbout">Обо мне</button><button data-price class="cost">Цены</button><a href="#contact" class="cta">Написать</a><button id="lang">EN</button></nav>
+</header>
+
+<main id="track"></main>
+<div id="floor" aria-hidden="true"></div>
+<div id="panels"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="gold"><stop offset="0" stop-color="#c98a0a"/><stop offset=".3" stop-color="#f0bb38"/><stop offset=".5" stop-color="#fff3c4"/><stop offset=".7" stop-color="#f0bb38"/><stop offset="1" stop-color="#d79a14"/></linearGradient><linearGradient id="roll"><stop offset="0" stop-color="#000" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".16"/><stop offset=".65" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></linearGradient></svg>
+<div id="tip" aria-hidden="true"></div>
+
+<div id="tl">
+  <div id="names"></div>
+  <div id="clips"></div>
+  <div id="head"><span id="tc">00:00:00</span></div>
+</div>
+
+<dialog id="price" aria-labelledby="priceT"><div class="sheet">
+  <h2 id="priceT">Прайс-лист</h2>
+  <dl id="rows"></dl>
+  <div class="deals"><p><b>Пак роликов</b>Цена ниже, чем за один ролик. Чем больше пак, тем дешевле каждый.</p><p><b>Постоянная работа</b>Рассматриваю работу в команде за ставку.</p></div>
+  <p class="note">Минуты считаются по готовому ролику. Есть договорные тарифы, точную сумму назову до начала.</p>
+  <div class="ways"><a class="btn" href="https://t.me/marselcum" target="_blank" rel="noopener">Узнать цену в Telegram</a><button class="btn line" id="closePrice">Закрыть</button></div>
+</div></dialog>
+
+<dialog id="cv" aria-labelledby="cvT"><div class="cvbar"><button class="btn" data-pdf>Скачать PDF</button><button class="btn line" id="closeCv">Закрыть</button></div><div class="cvpaper" id="cvBody"></div></dialog>
+
+<script src="lang.js"></script>
+<script src="works.js"></script>
+<script src="cv.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
