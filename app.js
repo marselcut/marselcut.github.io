@@ -1,4 +1,4 @@
-import * as T from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js';
+import * as T from './three.module.min.js';
 import { openMac, closeDemo } from './mac.js';
 import { STAGES, processHtml, initProcess } from './process.js';
 
